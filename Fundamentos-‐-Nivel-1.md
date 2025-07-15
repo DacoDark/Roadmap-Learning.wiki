@@ -73,3 +73,73 @@ Paradigma que organiza el código en objetos con atributos y métodos
 * Documentos JSON/BSON
 * Escalabilidad horizontal
 * Consultas rápidas para datos no relacionales
+# 🎓 Ejercicios prácticos
+## Condicionales, ciclos y funciones
+1. Calculadora de IMC 
+    * Ingresar peso y estatura.
+    * calcular IMC.
+    * Mostrar categoría con condicionales.
+2. Generador de tablas de multiplicar   
+    * Usar ciclos para imprimir tablas del 1 al 12.
+3. Conversor de temperaturas
+    * Convertir de Celsius a Fahrenheit y viceversa con funciones.
+4. Sistema de puntuación de exámenes
+    * Leer puntajes, aplicar redondeo y mostrar resultados finales.
+
+## Algoritmos recursivos
+5. Cálculo de factorial de un número
+    * Usar recursión para implementar `n!`
+6. Serie de Fibonacci
+    * Recursivo y versión con memoización
+7. Potencias matemáticas
+    * Implementar sin usar operadores matemáticos directos.
+8. Suma recursiva de dígitos
+    * Sumar los dígitos de un número hasta obtener un solo dígito.
+
+## Manejo de excepciones
+9. Validador de entrada de datos numéricos
+    * Pedir edad y rechazar entradas inválidad con `try/except`
+10. Calculadora con recuperación de errores
+    * Manejar errores por división por cero y entrada inválida.
+11. Carga segura de archivos
+    * Leer un archivo y manejar excepciones si no existe.
+
+## Estructura de Datos
+12. Gestor de tareas con listas y diccionarios
+    * Agregar, eliminar y listar tareas con estructuras dinámicas
+13. Árbol binario de búsqueda simple (insertar y buscar)
+    * Crear nodos e implementar recorrido in-order.
+14. Representación de grafos y búsqueda DFS/BFS
+    * Crear un grafo no dirigido y recorrerlo
+15. Contador de palabras en texto.
+    * Usar diccionarios para contar la frecuencia de palabras.
+
+## POO
+16. Clase `CuentaBancaria` con depósito y retiro
+    * Modelar una cuenta con encapsulamiento y validaciones.
+17. Sistema de gestión de estudiantes
+    * Crear clases `Estudiante`,`Curso`, etc y relacionarlos.
+18. Simulador de gestión entre personajes
+    * Clases con atributos y métodos (ataque, defensa)
+19. Tienda con carrito de compras
+    * Clases para `productos`,`carrito`,`descuentos`.
+
+## Base de datos (SQL y NoSQL)
+20. Gestor de contactos en SQLite
+    * Crear tabla, insertar, listar y buscar por contactos
+21. Consulta de ventas agrupadas por categoría
+    * SQL con `GROUP BY`, `SUM`, `ORDER BY`
+22. Registro de productos con MongoDB
+    * Insertar y consultar productos por categoría
+23. Sistema de reserva de citas (MongoDB)
+    * Agendar, cancelar y mostrar citas en base a filtros.
+
+## Lenguaje Backend
+24. API REST básica en JAva con Spring Boot
+    * Crear endpoints para productos (`GET`, `POST`)
+25. Servidor web simple en Go
+    * Servidor HTTP que devuelve texto y JSON
+26. Formulario de contacto con Node.js + Express
+    * Recoger datos y guardarlos en MongoDB
+27. Conversor de monedas en Python (CLI)
+    * Interfaz por consola que convierte valores entre monedas
